@@ -33,3 +33,12 @@ class MessageType:
     GAME_OVER = 'game_over'
     PLAYER_LIST = 'player_list'
     CHAT = 'chat'
+
+    # 匹配系统消息
+    CREATE_ROOM = 'create_room'
+    JOIN_ROOM = 'join_room'
+    LEAVE_ROOM = 'leave_room'
+    ROOM_INFO = 'room_info'
+    MATCH_START = 'match_start'
+    LIST_ROOMS = 'list_rooms'
+    ROOM_LIST = 'room_list'
